@@ -6,10 +6,10 @@ Godot 4.7 ile yapılmış 2D savunma oyunu.
 
 Hazır Windows sürümü:
 
-1. **[KalpBekcisi-win64.zip (37 MB) indir](https://github.com/serhanardadursunees-collab/HeartDefender/releases/download/v1.0/KalpBekcisi-win64.zip)** — en kolay ve en güvenli yol.
-   - İndirdiğin zip'i bir klasöre çıkar, içindeki `KalpBekcisi.exe` dosyasını çalıştır.
-   - Windows "Bu uygulama bilgisayarınızda çalışamıyor" / "Windows protected your PC" derse: "Daha fazla bilgi" → **Yine de çalıştır**. (Exe imzasız olduğu için SmartScreen uyarır.)
-2. Alternatif: depodaki `build/KalpBekcisi-win64.zip` dosyası (aynı arşiv).
+1. **En kolay: [KalpBekcisi.exe indir (105 MB)](https://github.com/serhanardadursunees-collab/HeartDefender/releases/download/v1.0/KalpBekcisi.exe)** — inen dosyaya çift tıkla, oyun açılır. Kurulum/zip yok.
+   - Chrome/Edge "bu tür dosya indirilemez" derse: **İndirmeyi sürdür / Keep**.
+   - Windows SmartScreen uyarısı çıkarsa: **Daha fazla bilgi → Yine de çalıştır**.
+2. Alternatif: **[KalpBekcisi-win64.zip (37 MB)](https://github.com/serhanardadursunees-collab/HeartDefender/releases/download/v1.0/KalpBekcisi-win64.zip)** veya depodaki `build/KalpBekcisi-win64.zip`.
 
 > **Önemli:** Depodaki `build/KalpBekcisi.exe` Git LFS ile saklıyor. GitHub'ın **"Download ZIP"** butonu veya LFS kurulu olmayan bir `git clone` bu dosyayı 105 MB'lık oyun yerine **130 baytlık bir metin dosyası** olarak indirir — o zaman Windows "Bu uygulama bu bilgisayarda çalışamıyor" der. Doğru dosya 105.4 MB olmalı; 130 bayt görüyorsan yanlış dosyayı indirmişsin.
 > Exe'yi dosya listesinden tek tek indireceksen: dosyaya tıkla → sağ üstteki **Download** butonu.
