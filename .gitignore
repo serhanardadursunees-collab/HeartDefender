@@ -5,8 +5,5 @@
 .import/
 *.translation
 
-# Paketlenmiş build arşivleri (exe'ler Git LFS ile takip edilir)
-build/*.zip
-
 # Üçüncü parti editör eklentileri (ayrıca kurulur)
 addons/godot_ai/
