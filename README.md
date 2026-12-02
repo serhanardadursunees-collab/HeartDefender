@@ -6,9 +6,9 @@ Godot 4.7 ile yapılmış 2D savunma oyunu.
 
 Hazır Windows sürümü:
 
-1. `build/KalpBekcisi.exe` dosyasını indir (GitHub'da dosyaya tıkla → **Download**).
-   - Dosya Git LFS ile saklandığı için 105 MB'lık gerçek exe olarak iner.
-   - Alternatif olarak **Releases** sayfasından `KalpBekcisi-win64.zip` (37 MB) indirilebilir.
+1. **[KalpBekcisi-win64.zip (37 MB) indir](https://github.com/serhanardadursunees-collab/HeartDefender/releases/download/v1.0/KalpBekcisi-win64.zip)** — en kolay yol.
+   - Alternatif: repodaki `build/KalpBekcisi.exe` dosyası (105 MB, Git LFS ile saklı).
+   - Dosya Git LFS ile saklandığı için indirirken 105 MB'lık gerçek exe olarak iner.
 2. `KalpBekcisi.exe` dosyasını çalıştır. Kurulum gerekmez.
 
 > Git ile klonlayacaksan önce Git LFS kurulu olmalı:
