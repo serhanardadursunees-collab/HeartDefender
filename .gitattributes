@@ -1,0 +1,2 @@
+# 100 MB üzerindeki build dosyaları Git LFS ile saklanır
+build/*.exe filter=lfs diff=lfs merge=lfs -text
